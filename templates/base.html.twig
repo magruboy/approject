@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Document{% endblock %}</title>
+    {% block styles %}
+        <style>
+            h1 {
+                color: #26a07e;
+                font-family: sans-serif;
+            }
+        </style>
+    {% endblock %}
+    {% block scripts %}{% endblock %}
+</head>
+<body>
+    {% block header %}{% endblock %}
+    <main>
+        {% block body %}{% endblock %}
+    </main>
+    {% block footer %}{% endblock %}
+</body>
+</html>
